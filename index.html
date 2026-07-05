@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/home.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Landing Page</title>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-link" style="color: rgb(177, 151, 252);" id="nav_logo"> Link Tree</i>
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="sobre.html">Sobre</a>r
+                </li>
+                <li class="nav-item">
+                    <a href="redes.html">Redes</a>
+                </li>
+            </ul>
+
+            <a href="sobre.html">
+                <button class="btn-default">Saiba Mais</button>
+            </a>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#redes">Redes</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main #content>
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    Tamara
+                    <span>Silva</span>
+                </h1>
+
+                <p class="description">
+                    Vlogs, tutoriais de makes, recomendaçoes de produtos da moda feminina e muito mais!
+                </p>
+
+                <div id="cta_buttons">
+                    <a href="sobre.html" class="btn-default">
+                        Saiba Mais
+                    </a>
+                    <a href="https://www.youtube.com/@tamarasilva" id="yt_button">
+                        <button class="btn-default">
+                            <i class="fa-brands fa-youtube"></i>
+                        </button>
+                        Tamara Silva YT
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img id="img_home" src="img/WhatsApp-Image-2026-06-19-at-12.57.27.png">
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>
