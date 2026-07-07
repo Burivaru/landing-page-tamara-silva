@@ -40,35 +40,44 @@ header {
     display: none;
 }
 
-@media screen and (max-width: 1170px) {
+@media screen and (max-width:1170px){
+
     #nav_list,
-    .btn-default{
-        display: none;
-    }
-    #mobile_btn {
-        display: block;
-        border: none;
-        background-color: transparent;
-        font-size: 1.5rem;
-        cursor: pointer;
-    }
-    #mobile_menu.active {
-       display: flex;
-       flex-direction: column;
-       align-items: center;
+    #navbar > a{
+        display:none;
     }
 
-    #mobile_nav_list {
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        margin: 12px 0px;
+    #mobile_btn{
+        display:block;
+        border:none;
+        background:transparent;
+        font-size:1.8rem;
+        cursor:pointer;
     }
 
-    #mobile_nav_list .nav-item {
-       list-style: none;
-       text-align: center;
-    }
+    #mobile_menu{
+    display: none;
+ }
+ #mobile_menu.active{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+ #mobile_nav_list{
+    width: 100%;
+    padding: 20px 0;
+ }
+ #mobile_nav_list .nav-item{
+    list-style: none;
+    text-align: center;
+    margin: 15px 0;
+ }
+
+ #mobile_nav_list a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+ }
 }
 
 .title_sobre {
@@ -101,7 +110,7 @@ header {
 }
 
 .social-card a{
-    width: 380px;
+    width:min(380px,90vw);
     height: 70px;
 
     display: flex;
@@ -118,6 +127,26 @@ header {
 
     box-shadow: 0 5px 15px rgba(0,0,0,.1);
     transition: .3s;
+
+    @media screen and (max-width:600px){
+
+    .main_redes{
+        margin-top:40px;
+        padding:15px;
+    }
+
+    .social-card a{
+        height:65px;
+        gap:15px;
+        font-size:.95rem;
+    }
+
+    .social-card i{
+        width:40px;
+        height:40px;
+        font-size:1.2rem;
+    }
+ }
 }
 
 .social-card a:hover{
@@ -142,4 +171,19 @@ header {
 .social-card span{
     font-size: 1.1rem;
     font-weight: 600;
+}
+
+@media screen and (max-width:700px){
+
+    .title_sobre{
+        font-size:1.6rem;
+        text-align:center;
+        padding:0 20px;
+    }
+
+    #text{
+        font-size:1rem;
+        padding:0 20px;
+        text-align:left;
+    }
 }

@@ -52,3 +52,63 @@
     width: 80%;
     margin-left: 100px;
 }
+
+@media screen and (max-width: 1170px) {
+
+    #home{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    #cta{
+        width: 100%;
+        margin-top: 30px;
+        align-items: center;
+    }
+
+    #cta .title{
+        font-size: 3rem;
+    }
+
+    #cta .description{
+        width: 90%;
+        font-size: 1rem;
+    }
+
+    #cta_buttons{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        align-items: center;
+    }
+
+    #banner{
+        width: 100%;
+        align-items: center;
+    }
+
+    #img_home{
+        width: 70%;
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width: 600px){
+
+    #cta .title{
+        font-size: 2.3rem;
+    }
+
+    #img_home{
+        width: 90%;
+    }
+
+    #yt_button{
+        width: 90%;
+        justify-content: center;
+    }
+}
